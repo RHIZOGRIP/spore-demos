@@ -11,6 +11,14 @@ paragraph of protocol.
 | [Sphere grid](rhino/) | Rhino 8 | run once, Windows with spore in WSL 2 |
 | [Kêr-Is](godot/keris/) | Godot 4.7 | two turns, game, videos, bot data and checks included |
 
+## Spore in a product
+
+[Oki](https://keepoki.com/) is spore packaged as a product: a self-hosted personal agent, installed
+on Windows or Linux as an appliance and used from the browser. There is nothing to run from this
+repository. It is listed here because it shows the other end of the range: the same runtime as
+these demos, set up for someone who never opens a terminal. Its source is at
+[RHIZOGRIP/oki](https://github.com/RHIZOGRIP/oki).
+
 ## What these demos show
 
 A spore working by itself for a long time, on complex work in several phases, from one prompt or a
